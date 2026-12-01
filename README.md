@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version 2.4.2](https://img.shields.io/badge/version-2.4.2-475569.svg)](CHANGELOG.md)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](pyproject.toml)
+[![Preprint: medRxiv](https://img.shields.io/badge/preprint-medRxiv-b31b1b.svg)](https://doi.org/10.64898/2026.11.28.26369195)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24247612.svg)](https://doi.org/10.5281/zenodo.24247612)
 
 Code, notebooks, and cohort-level results for **"Multimodal Classification of Primary Liver
 Tumors on Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External
@@ -11,6 +13,12 @@ Transportability"**. The study distinguishes hepatocellular carcinoma (HCC), int
 cholangiocarcinoma (ICC), and combined hepatocellular-cholangiocarcinoma (cHCC-CCA) with a 3D CNN,
 radiomics, and late fusion; audits the public training dataset for acquisition artifacts; and
 tests the models on an external cohort from another hospital.
+
+**Authors:** Wen Xuezhi and Hamza El Massaoudy (corresponding author), Nanjing University of Information
+Science and Technology, Nanjing, China.
+
+**Paper:** preprint on medRxiv, https://doi.org/10.64898/2026.11.28.26369195 (not certified by peer review).
+**Code archive:** Zenodo, https://doi.org/10.5281/zenodo.24247612.
 
 **Start here:** [Quick start](docs/quickstart.md) · [Revision overview](docs/revision_2026-10.md) ·
 [Dataset audit](docs/plc_cect_dataset_audit.md) · [Notebooks](notebooks/README.md) ·
@@ -108,6 +116,10 @@ MCT-LTDiag from [Harvard Dataverse](https://doi.org/10.7910/DVN/S3RW15), and HCC
 [TCIA](https://doi.org/10.7937/TCIA.5FNA-0924), following each provider's
 terms. Patient images, masks, clinical rows, splits, predictions, and checkpoints are not
 distributed here; see the [privacy boundary](docs/privacy_and_data_boundary.md).
+
+Cite the paper as: Wen Xuezhi, Hamza El Massaoudy. *Multimodal Classification of Primary Liver Tumors on
+Multiphase CT: Internal Performance, Acquisition Artifacts, and Limited External Transportability*.
+medRxiv, 2026. https://doi.org/10.64898/2026.11.28.26369195
 
 Cite the software with [CITATION.cff](CITATION.cff). The
 [v1.1.0 release](https://github.com/hamzaelmassaoudy/multimodal-liver-tumor-classification/releases/tag/v1.1.0)
